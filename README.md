@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://agent-app-store.github.io/polish/">Official Website (English)</a> · <a href="https://agent-app-store.github.io/polish/zh.html">中文宣传页</a>
+  🌐 <a href="https://polish.tabenren.com/">Official Website (English)</a> · <a href="https://polish.tabenren.com/zh.html">中文宣传页</a>
 </p>
 
 ---
