@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>润色 — 极简纯端侧 AI 文字润色工具（iOS &amp; macOS）</title>
+  <meta name="description" content="润色（Polish）是一款极简、隐私优先的日常文字 AI 润色工具。基于 Apple 原生端侧模型 FoundationModels 离线运行，支持 iPhone 与 Mac。" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="zh.html">
+        <img src="assets/icon.png" alt="润色应用图标" />
+        <span>润色</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#workflow">使用方式</a>
+        <a href="#features">核心特性</a>
+        <a href="#themes">主题方案</a>
+        <a href="#requirements">系统要求</a>
+      </nav>
+      <a class="lang-switch" href="index.html" aria-label="Switch to English">English</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">✦ 由 Apple 原生端侧模型驱动</div>
+        <h1>极简纯端侧 AI 文字润色工具</h1>
+        <p class="lead">
+          输入或粘贴日常文字，通过 Apple 原生 <strong>FoundationModels</strong> 在本地离线完成语调与表达润色，一键对比原文并拷贝。零云端上传，零多余干扰。
+        </p>
+        <div class="hero-badges">
+          <span class="badge">iOS &amp; macOS 原生 SwiftUI</span>
+          <span class="badge">100% 离线隐私安全</span>
+          <span class="badge">SwiftData 本地历史记录</span>
+          <span class="badge">中文 · EN · 日本語 · 한국어</span>
+        </div>
+
+        <div class="showcase">
+          <div class="device-card mac">
+            <img src="assets/mac.png" alt="润色 macOS 端界面截图" />
+            <div class="device-label">macOS 端 — 经典暖棕主题</div>
+          </div>
+          <div class="device-card iphone">
+            <img src="assets/iphone.png" alt="润色 iOS 端界面截图" />
+            <div class="device-label">iOS 端 — 复古红绿主题</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>如 Google 翻译般极简顺手</h2>
+          <p>打开即写，没有冗长对话流，无需编写复杂提示词，专注日常文字的即时润色。</p>
+        </div>
+        <div class="workflow">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>输入或一键粘贴</h3>
+            <p>在两端对齐的纯净画布中直接输入文字，或点击左下角<strong>「粘贴」</strong>快速填入剪贴板内容。</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>点击 AI 润色</h3>
+            <p>将底部胶囊切换至<strong>「AI 润色」</strong>（Mac 端支持 <code>⌘↩</code>），端侧大模型立即按你的风格与级别离线润色。</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>对比与一键拷贝</h3>
+            <p>随时在<strong>「原文」</strong>与<strong>「AI 润色」</strong>间切换对照，点击左下角一键拷贝，所有记录自动存入本地历史。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>克制专注，恰到好处</h2>
+          <p>仅保留三项高频设置与本地历史记录，将绝大部分屏幕空间还给文字本身。</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>100% 端侧离线隐私</h3>
+            <p>完全基于 Apple 原生 <strong>FoundationModels</strong> 本地推理，消息、邮件与个人想法绝不离开你的设备。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>7 种风格设定</h3>
+            <p>无需手写提示词，一键切换不同表达语调与行文气质。</p>
+            <div class="tag-list">
+              <span class="tag">默认</span>
+              <span class="tag">专业可靠</span>
+              <span class="tag">亲和友善</span>
+              <span class="tag">直言不讳</span>
+              <span class="tag">天马行空</span>
+              <span class="tag">高效务实</span>
+              <span class="tag">吐槽达人</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎚️</div>
+            <h3>3 档润色级别</h3>
+            <p>自由掌控修改幅度，从轻微纠错到深度风格重构。</p>
+            <div class="tag-list">
+              <span class="tag">基本润色</span>
+              <span class="tag">中等润色</span>
+              <span class="tag">深度润色</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🕘</div>
+            <h3>SwiftData 本地历史</h3>
+            <p>自动沉淀每次润色记录，支持关键词搜索、原文与润色稿对照查看、一键拷贝或载入主界面继续编辑。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⌨️</div>
+            <h3>iPhone &amp; Mac 双端原生</h3>
+            <p>全原生 SwiftUI 打造。macOS 端额外提供菜单栏常驻入口与快捷键（<code>⌘↩</code>、<code>⌘⇧C</code>、<code>⌘Y</code>、<code>⌘,</code>）。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>四国语言包</h3>
+            <p>完整内置多语言界面与对应润色提示词，默认自动跟随系统语言。</p>
+            <div class="tag-list">
+              <span class="tag">简体中文</span>
+              <span class="tag">English</span>
+              <span class="tag">日本語</span>
+              <span class="tag">한국어</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="container">
+        <div class="theme-panel">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <h2>6 套精致纸感主题方案</h2>
+            <p>点击下方色板，实时预览应用内置的 6 套低饱和度配色主题。</p>
+          </div>
+          <div class="theme-swatches" id="themeSwatches">
+            <button class="swatch-btn active" data-bg="#fcf7f2" data-surface="#ffffff" data-primary="#994a33" data-soft="rgba(153,74,51,0.10)">
+              <span class="swatch-dot" style="background:#fcf7f2"><span class="swatch-dot-inner" style="background:#994a33"></span></span>
+              经典暖棕
+            </button>
+            <button class="swatch-btn" data-bg="#f2e4e7" data-surface="#fafaf6" data-primary="#3b2226" data-soft="rgba(59,34,38,0.10)">
+              <span class="swatch-dot" style="background:#f2e4e7"><span class="swatch-dot-inner" style="background:#3b2226"></span></span>
+              浓情红豆
+            </button>
+            <button class="swatch-btn" data-bg="#dce5db" data-surface="#f6f9f5" data-primary="#b24032" data-soft="rgba(178,64,50,0.10)">
+              <span class="swatch-dot" style="background:#dce5db"><span class="swatch-dot-inner" style="background:#b24032"></span></span>
+              复古红绿
+            </button>
+            <button class="swatch-btn" data-bg="#e8e0d7" data-surface="#faf7f4" data-primary="#1e8883" data-soft="rgba(30,136,131,0.10)">
+              <span class="swatch-dot" style="background:#e8e0d7"><span class="swatch-dot-inner" style="background:#1e8883"></span></span>
+              青碧素雅
+            </button>
+            <button class="swatch-btn" data-bg="#d3e0ec" data-surface="#f7fafc" data-primary="#0e3352" data-soft="rgba(14,51,82,0.10)">
+              <span class="swatch-dot" style="background:#d3e0ec"><span class="swatch-dot-inner" style="background:#0e3352"></span></span>
+              深海蔚蓝
+            </button>
+            <button class="swatch-btn" data-bg="#e6ddd0" data-surface="#faf7f2" data-primary="#c85840" data-soft="rgba(200,88,64,0.10)">
+              <span class="swatch-dot" style="background:#e6ddd0"><span class="swatch-dot-inner" style="background:#c85840"></span></span>
+              暖阳暖沙
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>系统要求</h2>
+          <p>采用 Apple 最新原生技术栈，兼顾流畅响应与端侧隐私。</p>
+        </div>
+        <div class="req-box">
+          <div class="req-item">
+            <h3>iOS 端（iPhone / iPad）</h3>
+            <p>需 iOS 26.0 及以上系统，且设备支持并在系统设置中开启 Apple Intelligence。</p>
+          </div>
+          <div class="req-item">
+            <h3>macOS 端（Apple Silicon）</h3>
+            <p>需 macOS 26.0 及以上系统，且在搭载 Apple 芯片的 Mac 上开启 Apple Intelligence 以使用端侧润色。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>润色 (Polish)</strong> · 基于 SwiftUI、SwiftData 与 Apple FoundationModels 打造 · <a href="index.html">Switch to English</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.swatch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.swatch-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const root = document.documentElement;
+        root.style.setProperty('--bg', btn.dataset.bg);
+        root.style.setProperty('--surface', btn.dataset.surface);
+        root.style.setProperty('--primary', btn.dataset.primary);
+        root.style.setProperty('--primary-soft', btn.dataset.soft);
+      });
+    });
+  </script>
+</body>
+</html>
